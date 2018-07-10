@@ -2,6 +2,21 @@
 
 # RBAC
 
+## Role definition
+A role definition is a collection of permissions. It's sometimes just called a role. A role definition lists the operations that can be performed, such as read, write, and delete. Roles can be high-level, like owner, or specific, like virtual machine reader.
+
+## Scope
+Scope is the boundary that the access applies to. When you assign a role, you can further limit the actions allowed by defining a scope.
+
+## Security principal
+A security principal is an object that represents a user, group, or service principal that is requesting access to Azure resources.
+### Service principal - 
+A security identity used by applications or services to access specific Azure resources. You can think of it as a user identity (username and password or certificate) for an application.
+
+
+## Role assignment
+A role assignment is the process of binding a role definition to a user, group, or service principal at a particular scope for the purpose of granting access. Access is granted by creating a role assignment, and access is revoked by removing a role assignment.
+
 [Create and update](https://docs.microsoft.com/en-us/azure/role-based-access-control/tutorial-custom-role-cli) costume roles.
 
 # [Policies](https://docs.microsoft.com/en-us/azure/azure-policy/azure-policy-introduction) 
