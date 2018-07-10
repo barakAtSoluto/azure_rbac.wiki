@@ -10,8 +10,7 @@ Scope is the boundary that the access applies to. When you assign a role, you ca
 
 ## Security principal
 A security principal is an object that represents a user, group, or service principal that is requesting access to Azure resources.
-### Service principal - 
-A security identity used by applications or services to access specific Azure resources. You can think of it as a user identity (username and password or certificate) for an application.
+### Service principal - A security identity used by applications or services to access specific Azure resources. You can think of it as a user identity (username and password or certificate) for an application.
 
 
 ## Role assignment
