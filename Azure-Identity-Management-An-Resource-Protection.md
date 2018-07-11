@@ -13,6 +13,18 @@ A security principal is an object that represents a user, group, or service prin
 
 __Service principal__ - A security identity used by applications or services to access specific Azure resources. You can think of it as a user identity (username and password or certificate) for an application.
 
+## Role Attributes 
+1. __Actions__
+The actions permission specifies the management operations that the role allows to be performed. It is a collection of operation strings that identify securable operations of Azure resource providers.
+
+2. __ notActions__
+The notActions permission specifies the management operations that are excluded from the allowed actions. Use the notActions permission if the set of operations that you want to allow is more easily defined by excluding restricted operations. The access granted by a role (effective permissions) is computed by subtracting the notActions operations from the actions operations.
+
+If a user is assigned a role that excludes an operation in notActions, and is assigned a second role that grants access to the same operation, the user is allowed to perform that operation. notActions is not a deny rule – it is simply a convenient way to create a set of allowed operations when specific operations need to be excluded.
+
+3. __dataActions__
+
+4. __ notDataActions__
 
 ## Role assignment
 A role assignment is the process of binding a role definition to a user, group, or service principal at a particular scope for the purpose of granting access. Access is granted by creating a role assignment, and access is revoked by removing a role assignment.
